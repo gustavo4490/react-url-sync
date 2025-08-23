@@ -1,7 +1,7 @@
 {
   "name": "@hunab/react-url-sync",
   "private": false,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A simple React hook to synchronize component state with URL query parameters.",
   "type": "module",
   "main": "./dist/react-url-sync.umd.js",
