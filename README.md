@@ -17,7 +17,7 @@
 
 ## 📦 Installation
 ```bash
-npm install react-url-sync
+npm install @gustavo4490/react-url-sync
 # or
 yarn add react-url-sync
 # or

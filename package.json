@@ -1,5 +1,5 @@
 {
-  "name": "react-url-sync",
+  "name": "@gustavo4490/react-url-sync",
   "private": false,
   "version": "1.0.0",
   "description": "A simple React hook to synchronize component state with URL query parameters.",
